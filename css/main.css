@@ -1,0 +1,39 @@
+h1 {
+    font-family: 'Lucida Grande';
+    font-size: 40px;
+    margin-top: 50px;
+    margin-left: 300px;
+}
+
+h2 {
+    font-family: 'Lucida Grande';
+    font-size: 30px;
+    margin-left: 300px;
+}
+
+button {
+    font-family: 'Lucida Grande';
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+    margin-top: 0px;
+    margin-left: 20px;
+}
+
+#pendientes div, #realizadas div {
+    font-family: 'Lucida Grande';
+    font-size: 20px;
+    border: 2px solid #ccc;
+    padding: 7px 10px;
+    margin-bottom: 5px;
+    background-color: #fff;
+    margin-left: 300px;
+    width: 50%;
+    cursor: pointer;
+}
+
+#realizadas div {
+    background-color: #d4f8d4;
+    text-decoration: line-through;
+}
